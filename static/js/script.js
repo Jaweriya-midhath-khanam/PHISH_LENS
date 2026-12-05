@@ -175,7 +175,7 @@ async function fetchModelHealth() {
     const res = await fetch('/api/health');
     const data = await res.json();
     if (data.model_loaded) {
-      badgeText.textContent = 'AI Model: Active (91.5% Acc)';
+      badgeText.textContent = 'AI Model: Active (85.57% Acc)';
       badgeWrap.style.borderColor = 'rgba(16, 185, 129, 0.4)';
     } else {
       badgeText.textContent = 'Model: Offline';
